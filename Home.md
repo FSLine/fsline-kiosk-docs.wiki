@@ -1,6 +1,4 @@
-Welcome to the fsline-kiosk-docs wiki!
-
-Install
+Установка
 ===
 
 [Video](https://youtu.be/gKQujDGfggI)
